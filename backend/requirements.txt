@@ -1,0 +1,104 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+
+sqlalchemy
+alembic
+asyncpg  # PostgreSQL async driver
+psycopg2-binary  # PostgreSQL sync driver (backup)
+
+
+redis
+
+
+celery
+kombu
+
+
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+cryptography
+
+
+httpx
+aiohttp
+
+
+python-docx
+python-pptx
+PyPDF2
+docx2pdf
+mammoth
+
+
+aiosmtplib
+yagmail
+emails
+
+# Data Processing
+pandas
+numpy
+
+# System Monitoring
+psutil
+
+# File Processing
+python-magic
+pillow
+
+# Date and Time
+python-dateutil
+pytz
+
+# Logging
+structlog
+colorama
+
+# Environment
+python-dotenv==1.0.0
+
+# WebSockets
+websockets==12.0
+
+# API Documentation
+markdown==3.5.1
+
+# Testing (Development)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+httpx==0.25.2  # For testing FastAPI endpoints
+
+# Development Tools
+black==23.11.0
+isort==5.12.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Production WSGI Server
+gunicorn==21.2.0
+
+# Performance Monitoring
+prometheus-client==0.19.0
+sentry-sdk[fastapi]==1.38.0
+
+# File Upload Handling
+aiofiles==23.2.1
+
+# Validation
+email-validator==2.1.0.post1
+
+# Utilities
+click==8.1.7
+tqdm==4.66.1
+rich==13.7.0
+
+# Retry Logic
+tenacity==8.2.3
+
+# Configuration
+dynaconf==3.2.4

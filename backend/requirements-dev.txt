@@ -1,0 +1,57 @@
+# FastAPI and ASGI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Database (SQLite for development)
+sqlalchemy==2.0.23
+aiosqlite==0.19.0
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+cryptography>=41.0.0
+
+# HTTP Client
+httpx==0.25.2
+aiohttp==3.9.1
+
+# Document Processing
+python-docx==0.8.11
+PyPDF2==3.0.1
+
+# Email (basic)
+aiosmtplib==3.0.1
+
+# Data Processing
+pandas==2.1.4
+numpy==1.25.2
+
+# System Monitoring
+psutil==5.9.6
+
+# File Processing
+pillow==10.1.0
+
+# Date and Time
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Logging
+structlog==23.2.0
+colorama==0.4.6
+
+# Environment
+python-dotenv==1.0.0
+
+# File Upload Handling
+aiofiles==23.2.1
+
+# Validation
+email-validator==2.1.0.post1
+
+# Utilities
+click==8.1.7
+rich==13.7.0
